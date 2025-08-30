@@ -1,0 +1,59 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #4facfe, #00f2fe); 
+  min-height: 100vh;
+  color: #fff;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 5%;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.5rem; 
+  color: #fff;
+  text-decoration: none;
+}
+
+.navigation a {
+  margin: 0 1rem;
+  text-decoration: none;
+  color: #fff;
+}
+
+.project {
+  text-align: center;
+  padding: 2rem 5%;
+}
+
+.project .title {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.project.card {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  padding: 1rem;
+  margin: 1rem auto;
+  max-width: 320px;
+  transition: transform 0.3s;
+}
+
+.project.card:hover {
+  transform: scale(1.05);
+}
+
+.project img img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.footer {
+  text-align: center;
+  padding: 2vh; 
+}
